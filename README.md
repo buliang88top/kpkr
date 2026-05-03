@@ -16,7 +16,7 @@
 - 官方入口可能会因为网络原因临时不可用  
 - 建议使用安全浏览器或 VPN 访问  
 - 请勿通过非官方渠道访问，以保障个人信息安全
-- - 打不开最强梯子：[VPN](https://link.vtpro.xyz/register?share_id=c83f229f-4120-4283-85fb-0f0de57983c1&lang=zh)  
+- 打不开最强梯子：[VPN](https://link.vtpro.xyz/register?share_id=c83f229f-4120-4283-85fb-0f0de57983c1&lang=zh)  
 
 ---
 
